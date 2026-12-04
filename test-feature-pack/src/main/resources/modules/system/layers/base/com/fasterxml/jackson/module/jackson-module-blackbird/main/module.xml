@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module name="com.fasterxml.jackson.module.jackson-module-blackbird" xmlns="urn:jboss:module:1.9">
+    <resources>
+        <artifact name="${com.fasterxml.jackson.module:jackson-module-blackbird}"/>
+    </resources>
+
+    <dependencies>
+        <module name="com.fasterxml.jackson.core.jackson-annotations"/>
+        <module name="com.fasterxml.jackson.core.jackson-core"/>
+        <module name="com.fasterxml.jackson.core.jackson-databind"/>
+        <module name="jakarta.ws.rs.api"/>
+        <module name="java.logging"/>
+        <module name="java.desktop"/>
+    </dependencies>
+</module>

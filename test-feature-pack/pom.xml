@@ -14,7 +14,7 @@
 	<parent>
 		<groupId>me.andidroid</groupId>
 		<artifactId>test-feature-pack-parent</artifactId>
-		<version>0.40.0-SNAPSHOT</version>
+		<version>0.42.0-SNAPSHOT</version>
 	</parent>
 
 	<artifactId>test-feature-pack</artifactId>
@@ -294,6 +294,11 @@
 		<dependency>
 			<groupId>com.fasterxml.jackson.jakarta.rs</groupId>
 			<artifactId>jackson-jakarta-rs-yaml-provider</artifactId>
+		</dependency>
+
+		<dependency>
+			<groupId>com.fasterxml.jackson.module</groupId>
+			<artifactId>jackson-module-blackbird</artifactId>
 		</dependency>
 
 	</dependencies>

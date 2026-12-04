@@ -14,10 +14,10 @@
 	<parent>
 		<groupId>me.andidroid</groupId>
 		<artifactId>test</artifactId>
-		<version>1.0.17</version>
+		<version>1.0.18</version>
 	</parent>
 	<artifactId>test-feature-pack-parent</artifactId>
-	<version>0.40.0-SNAPSHOT</version>
+	<version>0.42.0-SNAPSHOT</version>
 	<packaging>pom</packaging>
 	<name>WildFly Featurepack</name>
 
@@ -94,7 +94,7 @@
 		<enforcer.skip>true</enforcer.skip>
 		<java.version>25</java.version>
 		<javaee.version>11.0.0</javaee.version>
-		<microprofile.version>7.1</microprofile.version>
+		<microprofile.version>7.2</microprofile.version>
 
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
@@ -111,21 +111,21 @@
 
 		<!-- implementation dependency versions -->
 		<log4j.version>2.23.1</log4j.version>
-		<wildfly.version>42.0.0.Final</wildfly.version>
+		<wildfly.version>42.0.1.Final</wildfly.version>
 		<wildfly-core.version>34.0.1.Final</wildfly-core.version>
 		<wildfly-elytron.version>2.9.4.Final</wildfly-elytron.version>
 		<postgres.version>42.7.15</postgres.version>
 		<artemis.version>2.57.0</artemis.version>
 		
 		<hibernate.version>7.4.13.Final</hibernate.version>
-		<hibernate.search.version>8.3.0.Final</hibernate.search.version>
-		<hibernate.validator.version>8.1.0.Final</hibernate.validator.version>
+		<hibernate.search.version>8.4.0.Final</hibernate.search.version>
+		<hibernate.validator.version>9.1.1.Final</hibernate.validator.version>
 		<lucene.version>9.12.3</lucene.version>
-		<resteasy.version>7.0.2.Final</resteasy.version>
-		<infinispan.version>16.0.9</infinispan.version>
+		<resteasy.version>7.0.6.Final</resteasy.version>
+		<infinispan.version>16.3.1</infinispan.version>
 		<kafka.version>4.4.0</kafka.version>
 		<rocksdbjni.version>7.1.2</rocksdbjni.version>
-		<jackson.version>2.21.7</jackson.version>
+		<jackson.version>2.21.8</jackson.version>
 		<jaxb-runtime.version>4.0.9</jaxb-runtime.version>
 
 		<jts.version>1.20.0</jts.version>
@@ -142,7 +142,7 @@
 		<wildfly-galleon-plugin.version>8.2.3.Final</wildfly-galleon-plugin.version>
 
 		<wildfly-reactive-feature-pack.version>3.0.0.Final</wildfly-reactive-feature-pack.version>
-		<netty.version>4.1.139.Final</netty.version>
+		<netty.version>4.1.141.Final</netty.version>
 		<netty.tcnative.version>2.0.86.Final</netty.tcnative.version>
 		<netty.jni-util.version>0.0.12.Final</netty.jni-util.version>
 		<bucket4j.version>8.23.0</bucket4j.version>
