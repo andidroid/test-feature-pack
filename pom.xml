@@ -124,7 +124,7 @@
 		<resteasy.version>7.0.6.Final</resteasy.version>
 		<infinispan.version>16.3.1</infinispan.version>
 		<kafka.version>4.4.0</kafka.version>
-		<rocksdbjni.version>7.1.2</rocksdbjni.version>
+		<rocksdbjni.version>11.14.0</rocksdbjni.version>
 		<jackson.version>2.21.8</jackson.version>
 		<jaxb-runtime.version>4.0.9</jaxb-runtime.version>
 
